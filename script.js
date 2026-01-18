@@ -10,6 +10,7 @@ function verificar(){
         window.alert("Erro Digite um País")
     }
     else if(ver == "Brasil"){
+        
         res.innerHTML = `Sua Nacionalidade é do: ${ver} <br>`
         document.body.style.background = "green"
         foto.src = "fotos/br.jpg"
